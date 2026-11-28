@@ -1272,4 +1272,6 @@
 
 - [ ] https://careers.hellofresh.com/global/en/job/8393712?gh_jid=8393712 | HelloFresh | Quality Assurance Manager
 
+- [ ] https://careers.hellofresh.com/global/en/job/8419574?gh_jid=8419574 | HelloFresh | FSQA Technician
+
 ## Procesadas
