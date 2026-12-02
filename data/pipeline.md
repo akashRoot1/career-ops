@@ -1274,4 +1274,7 @@
 
 - [ ] https://careers.hellofresh.com/global/en/job/8419574?gh_jid=8419574 | HelloFresh | FSQA Technician
 
+- [ ] https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc | Deepgram | SDET, Agentic AI (Desktop Apps)
+- [ ] https://careers.hellofresh.com/global/en/job/8414023?gh_jid=8414023 | HelloFresh | Senior Manager, FSQA
+
 ## Procesadas
