@@ -1277,4 +1277,7 @@
 - [ ] https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc | Deepgram | SDET, Agentic AI (Desktop Apps)
 - [ ] https://careers.hellofresh.com/global/en/job/8414023?gh_jid=8414023 | HelloFresh | Senior Manager, FSQA
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5506994008 | Anthropic | Chip Design Verification Engineer
+- [ ] https://careers.hellofresh.com/global/en/job/8460822?gh_jid=8460822 | HelloFresh | Senior Expert, Value Stream FSQA
+
 ## Procesadas
