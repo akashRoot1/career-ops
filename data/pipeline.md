@@ -1280,4 +1280,7 @@
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5506994008 | Anthropic | Chip Design Verification Engineer
 - [ ] https://careers.hellofresh.com/global/en/job/8460822?gh_jid=8460822 | HelloFresh | Senior Expert, Value Stream FSQA
 
+- [ ] https://careers.hellofresh.com/global/en/job/8475868?gh_jid=8475868 | HelloFresh | [HELLOCONNECT] FSQA Coordinator
+- [ ] https://careers.hellofresh.com/global/en/job/8436650?gh_jid=8436650 | HelloFresh | Senior Food Safety & Quality Assurance Manager
+
 ## Procesadas
