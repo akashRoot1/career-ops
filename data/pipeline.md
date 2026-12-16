@@ -1283,4 +1283,7 @@
 - [ ] https://careers.hellofresh.com/global/en/job/8475868?gh_jid=8475868 | HelloFresh | [HELLOCONNECT] FSQA Coordinator
 - [ ] https://careers.hellofresh.com/global/en/job/8436650?gh_jid=8436650 | HelloFresh | Senior Food Safety & Quality Assurance Manager
 
+- [ ] https://helsing.ai/jobs/5059527101?gh_jid=5059527101 | Helsing | SIL & HWIL Design & Test Engineer
+- [ ] https://careers.hellofresh.com/global/en/job/8460827?gh_jid=8460827 | HelloFresh | Food Safety & Quality Assurance Supervisor
+
 ## Procesadas
