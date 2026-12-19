@@ -1286,4 +1286,6 @@
 - [ ] https://helsing.ai/jobs/5059527101?gh_jid=5059527101 | Helsing | SIL & HWIL Design & Test Engineer
 - [ ] https://careers.hellofresh.com/global/en/job/8460827?gh_jid=8460827 | HelloFresh | Food Safety & Quality Assurance Supervisor
 
+- [ ] https://careers.hellofresh.com/global/en/job/8443776?gh_jid=8443776 | HelloFresh | [US DC] Associate Director, Automation Engineering and Strategic Design
+
 ## Procesadas
