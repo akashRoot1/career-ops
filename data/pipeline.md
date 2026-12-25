@@ -1288,4 +1288,6 @@
 
 - [ ] https://careers.hellofresh.com/global/en/job/8443776?gh_jid=8443776 | HelloFresh | [US DC] Associate Director, Automation Engineering and Strategic Design
 
+- [ ] https://job-boards.greenhouse.io/isomorphiclabs/jobs/6293075004 | Isomorphic Labs | Associate Director, Quality Assurance (Global Regulatory Affairs & Strategy), Cambridge, MA
+
 ## Procesadas
