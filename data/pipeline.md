@@ -1290,4 +1290,7 @@
 
 - [ ] https://job-boards.greenhouse.io/isomorphiclabs/jobs/6293075004 | Isomorphic Labs | Associate Director, Quality Assurance (Global Regulatory Affairs & Strategy), Cambridge, MA
 
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/6308512004 | Vercel | Anti-Abuse Automation Engineer, Trust & Safety
+- [ ] https://careers.hellofresh.com/global/en/job/6751890?gh_jid=6751890 | HelloFresh | Inbound QC Auditor - Nights
+
 ## Procesadas
